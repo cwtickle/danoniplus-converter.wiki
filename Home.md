@@ -4,7 +4,8 @@
 - [https://cwtickle.github.io/danoniplus-converter/index.html](https://cwtickle.github.io/danoniplus-converter/index.html)
 
 ## 使い方
-1. 譜面ファイル(dos.txtなど)を上記ページにドロップして変換ファイル(dos_js.txt)をダウンロードします。
+1. 譜面ファイル(dos.txtなど)を上記ページにドロップして  
+変換ファイル(dos_js.txt)をダウンロードします。
 2. HTMLファイルを上記ページにドロップして変換ファイル(danoni.html)をダウンロードします。
 3. ダウンロードした2ファイルを、[Dancing☆Onigiri (CW Edition)](https://cwtickle.github.io/danoniplus/releases/)のフォルダ群の中の  
 [danoni]フォルダ（[danoni]フォルダと同一階層であれば、他のフォルダでも可）に移動して  
